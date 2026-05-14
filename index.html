@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InAmigos Foundation</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    line-height: 1.6;
+    background: #f4f4f4;
+    color: #333;
+}
+
+.container{
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+header{
+    background: #0d6efd;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.hero{
+    background:
+    linear-gradient(rgba(0,0,0,0.65), rgba(13,110,253,0.5)),
+    url('https://images.unsplash.com/photo-1529156069898-49953e39b3ac?q=80&w=1200&auto=format&fit=crop');
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.hero h2{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.hero p{
+    max-width: 700px;
+    margin: auto;
+    margin-bottom: 20px;
+}
+
+.btn{
+    display: inline-block;
+    background: #ff9800;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn:hover{
+    background: #e68900;
+}
+
+.about,
+.projects,
+.impact,
+.volunteer{
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.about h2,
+.projects h2,
+.impact h2,
+.volunteer h2{
+    margin-bottom: 20px;
+    color: #0d6efd;
+}
+
+.project-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.card{
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: all 0.4s ease;
+}
+
+.card:hover{
+    transform: translateY(-10px) scale(1.03);
+}
+
+.card img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h3{
+    margin: 15px 0 10px;
+}
+
+.card p{
+    padding: 0 15px 20px;
+}
+
+.impact{
+    background: #0d6efd;
+    color: white;
+}
+
+.impact-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.impact-grid h3{
+    font-size: 35px;
+}
+
+.volunteer{
+    background: white;
+}
+
+footer{
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Responsive Design */
+
+@media(max-width:768px){
+
+    .hero h2{
+        font-size: 28px;
+    }
+
+    .hero{
+        padding: 70px 20px;
+    }
+}
+.logo{
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid white;
+    margin-bottom: 10px;
+}
+nav{
+    background: white;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.nav-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-logo{
+    color: #0d6efd;
+}
+
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-links a:hover{
+    color: #0d6efd;
+}
+
+    </style>
+</head>
+<body>
+<!-- Navigation Bar -->
+<nav>
+    <div class="container nav-container">
+
+        <h2 class="nav-logo">InAmigos</h2>
+
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#volunteer">Volunteer</a></li>
+        </ul>
+
+    </div>
+</nav>
+    <!-- Header Section -->
+   <header>
+    <div class="container">
+
+        <!-- NGO Logo -->
+        <img src="logo.jpg" alt="InAmigos Logo" class="logo">
+
+        <h1>InAmigos Foundation</h1>
+        <p>Uniting Minds for Change</p>
+    </div>
+</header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h2>Together We Can Build a Better Society</h2>
+            <p>
+                InAmigos Foundation is a non-profit organization working towards 
+                education, women empowerment, environmental sustainability, 
+                animal welfare, and helping underprivileged communities.
+            </p>
+            <a href="#volunteer" class="btn">Join Us</a>
+        </div>
+    </section>
+
+    <!-- About NGO -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2>About the NGO</h2>
+            <p>
+                InAmigos Foundation, founded on September 23, 2020, by Mr. Govind Shukla (Founder & CEO), 
+                is a Section 8 registered non-profit organization committed to creating lasting social impact.
+                With its base in Chhattisgarh, the foundation operates across India, 
+                addressing critical societal issues through a network of dedicated professionals and volunteers.
+            </p>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <h2>Our Ongoing Projects</h2>
+
+            <div class="project-grid">
+
+                <div class="card">
+                    <img src="bachpan3.jpeg" alt="Education">
+                    <h3>Project BachpanShala</h3>
+                    <p>
+                        Supporting underprivileged children with education, 
+                        digital literacy, and life skills.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <img src="seva2.jpeg" alt="Food Distribution">
+                    <h3>Project Seva</h3>
+                    <p>
+                        Providing food, clothes, and essential support 
+                        to needy communities.
+                    </p>
+                </div>
+                <div class="card">
+                    <img src="jeev3.jpeg" alt="Animal Welfare">
+                    <h3>Project Jeev</h3>
+                    <p>
+                       Focuses on animal welfare,including rescuing and feeding stray animals.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <img src="udaan2.jpeg" alt="Women Empowerment">
+                    <h3>Project Udaan</h3>
+                    <p>
+                        Empowering women through skill development, 
+                        financial awareness, and self-employment opportunities.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <img src="prakriti1.jpeg" alt="Environment">
+                    <h3>Project Prakriti</h3>
+                    <p>
+                        Promoting environmental sustainability through 
+                        tree plantation and awareness campaigns.
+                    </p>
+                </div>
+                 <div class="card">
+                    <img src="Vikas.jpeg" alt="Skill development">
+                    <h3>Project Vikas</h3>
+                    <p>
+                 Focuses on empowering individuals and communities 
+        through skill development, career guidance, leadership programs, 
+        and educational support.
+     </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section class="impact">
+        <div class="container">
+            <h2>Our Social Impact</h2>
+
+            <div class="impact-grid">
+                <div>
+                    <h3>50,000+</h3>
+                    <p>Meals & Clothes Distributed</p>
+                </div>
+
+                <div>
+                    <h3>20,000+</h3>
+                    <p>Trees Planted</p>
+                </div>
+
+                <div>
+                    <h3>30,000+</h3>
+                    <p>Interns Trained</p>
+                </div>
+
+                <div>
+                    <h3>900+</h3>
+                    <p>Women Empowered</p>
+                </div>
+
+                <div>
+                    <h3>50+</h3>
+                    <p> Stray Animals feeded</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Volunteer Section -->
+    <section class="volunteer" id="volunteer">
+        <div class="container">
+            <h2>Become a Volunteer</h2>
+            <p>
+                Your support can change lives. Join our mission and 
+                contribute towards creating a compassionate society.
+            </p>
+
+            <a href="https://inamigosfoundation.org.in/" target="_blank" class="btn">
+                Support Us
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+    <h2>InAmigos Foundation</h2>
+
+    <p>Uniting Minds for Change</p>
+
+    <br>
+
+    <p>
+        Empowering communities through education, environment,
+        women empowerment, and social welfare initiatives.
+    </p>
+
+    <br>
+
+    <p>© 2026 InAmigos Foundation | NGO Awareness Webpage</p>
+</footer>
+
+</body>
+</html>
